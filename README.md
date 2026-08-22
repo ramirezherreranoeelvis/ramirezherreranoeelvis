@@ -1,34 +1,127 @@
-## Hi there 👋
+# Hi, I'm Elvis 👋
 
-<!--
-**ramirezherreranoeelvis/ramirezherreranoeelvis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer focused on building **web applications, backend systems and developer tools**.
 
-Here are some ideas to get you started:
+I mainly work with **Angular, Next.js, TypeScript, Java and Spring Boot**, with experience building reactive applications, APIs, database-driven systems and interactive web interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## Stats
+I enjoy working on projects that combine **frontend development, backend architecture, databases, visualization and software design**.
+
+---
+
+## 🧑‍💻 About Me
+
+```ts
+const elvis = {
+  role: "Full Stack Developer",
+
+  focus: [
+    "Frontend Development",
+    "Backend Development",
+    "Software Architecture",
+    "Developer Tools"
+  ],
+
+  frontend: [
+    "Angular",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Three.js"
+  ],
+
+  backend: [
+    "Java",
+    "Spring Boot",
+    "Spring WebFlux"
+  ],
+
+  databases: [
+    "PostgreSQL",
+    "MySQL",
+    "SQL Server",
+    "MongoDB",
+    "Firebase"
+  ],
+
+  tools: [
+    "Docker",
+    "Git",
+    "GitHub",
+    "Vercel"
+  ]
+};
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge\&logo=threedotjs\&logoColor=white)
+
+### Backend
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
+![Spring WebFlux](https://img.shields.io/badge/Spring_WebFlux-6DB33F?style=for-the-badge\&logo=spring\&logoColor=white)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
+
+### Tools & Deployment
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
+
+---
+
+## 🌐 Portfolio
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ramirezherreranoeelvis&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramirezherreranoeelvis&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41"/>
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://gatomontes.vercel.app/)
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ramirezherreranoeelvis&theme=chartreuse-dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ramirezherreranoeelvis&theme=darkhub&no-frame=true&row=1&column=7&margin-w=8&margin-h=8"/>
+**https://gatomontes.vercel.app/**
 
 </div>
 
 ---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramirezherreranoeelvis&theme=github_dark" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramirezherreranoeelvis&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramirezherreranoeelvis&theme=github_dark&utcOffset=-5" />
+
+</div>
+
+---
+
+## 📫 Contact
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-noeelvisramirezherrera%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:noeelvisramirezherrera@gmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-gatomontes.vercel.app-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://gatomontes.vercel.app/)
+
+</div>
